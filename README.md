@@ -5,8 +5,8 @@
 - **NIM**: 24090087
 
 ## Link
-- **GitHub Repository**: https://github.com/Yusufmaulanaaa/UTS-Yusuf Maulana Syifa-24090087
-- **GitHub Pages**: https://username.github.io/uts-Yusuf Maulana Syifa-24090087
+- **GitHub Repository**: https://github.com/Yusufmaulanaaa/UTS-YusufMaulanaSyifa-24090087
+- **GitHub Pages**: https://Yusufmaulanaaa.github.io/UTS-YusufMaulanaSyifa-24090087
 
 ## Deskripsi Project
 Project ini adalah implementasi website untuk Ujian Tengah Semester mata kuliah Pemrograman Web 1. Website terdiri dari 3 halaman utama:
