@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TokoKu - Login</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="login-wrapper">
+    
+    <div class="login-side-image">
+      <img src="img/kopi.png" alt="Coffee Shop">
+    </div>
+
+    <div class="login-box">
+        <h1>Welcome Back!</h1>
+        <p class="subtitle">Login untuk masuk ke aplikasi</p>
+
+        <div class="form">
+            <input type="email" id="email" placeholder="Masukkan Email">
+            <input type="password" id="nim" placeholder="Masukkan NIM">
+            <button class="btn-primary" onclick="login()">Login</button>
+        </div>
+
+        <p class="divider">atau login dengan</p>
+
+        <div class="social-login">
+            <div class="google-btn" onclick="socialLogin('Google')">
+              <img src="https://img.icons8.com/color/18/google-logo.png">
+              Google
+            </div>
+            <div class="facebook-btn" onclick="socialLogin('Facebook')">
+              <img src="https://img.icons8.com/color/18/facebook-new.png">
+              Facebook
+            </div>
+        </div>
+
+        <p style="margin-top: 20px; font-size: 14px;">
+        </p>
+
+    </div>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>

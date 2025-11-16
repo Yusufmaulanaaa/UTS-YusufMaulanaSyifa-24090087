@@ -1,0 +1,286 @@
+/* ===== COLOR THEME ===== */
+:root {
+  --coffee-dark: #3c2415;
+  --coffee: #6b3e22;
+  --coffee-light: #b07a55;
+  --cream: #f6ede4;
+  --cream-light: #fff8f3;
+  --accent: #e6c4a8;
+  --shadow: rgba(0, 0, 0, 0.14);
+}
+
+/* ===== GLOBAL RESET ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  background: linear-gradient(180deg, var(--cream), var(--cream-light));
+  color: var(--coffee-dark);
+  animation: fadeIn 0.7s ease;
+}
+
+/* Fade Animation */
+@keyframes fadeIn {
+  0% { opacity: 0; transform: translateY(10px); }
+  100% { opacity: 1; transform: translateY(0); }
+}
+
+/* ===== LOGIN PAGE ===== */
+.login-wrapper {
+  width: 960px;
+  height: 570px;
+  margin: 60px auto;
+  display: flex;
+  overflow: hidden;
+  border-radius: 22px;
+  box-shadow: 0 25px 60px var(--shadow);
+}
+
+.login-side-image {
+  flex: 1;
+}
+.login-side-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.login-box {
+  flex: 1;
+  padding: 55px;
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(10px);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-box h1 {
+  font-size: 31px;
+  font-weight: 700;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  margin-bottom: 26px;
+  font-size: 15px;
+  color: #937768;
+}
+
+.form input {
+  width: 100%;
+  padding: 14px;
+  margin-bottom: 14px;
+  font-size: 15px;
+  border-radius: 12px;
+  border: 1px solid #e0d3c7;
+  background: var(--cream-light);
+  transition: .25s;
+}
+.form input:focus {
+  border-color: var(--coffee-light);
+  box-shadow: 0 0 8px rgba(176, 122, 85, 0.4);
+}
+
+.btn-primary {
+  width: 100%;
+  padding: 13px;
+  background: linear-gradient(90deg, var(--coffee), var(--coffee-light));
+  color: #fff;
+  font-size: 16px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-weight: 700;
+  border: none;
+  transition: .25s;
+}
+.btn-primary:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 15px rgba(107, 62, 34, 0.35);
+}
+.btn-primary:active {
+  transform: scale(0.96);
+}
+
+.divider {
+  margin: 16px 0 12px;
+  text-align: center;
+  color: #7e5f4a;
+  font-size: 14px;
+}
+
+.social-login {
+  display: flex;
+  gap: 10px;
+}
+.google-btn, .facebook-btn {
+  flex: 1;
+  border-radius: 10px;
+  padding: 11px;
+  font-size: 14px;
+  background: #fff;
+  border: 1px solid #d4c4b6;
+  display: flex;
+  gap: 8px;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  transition: .2s;
+}
+.google-btn:hover, .facebook-btn:hover {
+  background: #f3e7db;
+}
+
+.footer-login {
+  margin-top: 22px;
+  font-size: 13px;
+  color: #9b7c65;
+  text-align: center;
+}
+
+/* ===== MAIN LAYOUT ===== */
+.layout {
+  display: flex;
+  min-height: 100vh;
+}
+
+.sidebar {
+  width: 240px;
+  padding: 25px;
+  background: linear-gradient(210deg, var(--coffee), #55341d);
+  box-shadow: 3px 0 10px rgba(0,0,0,.05);
+}
+.sidebar h3 {
+  color: #fff;
+  margin-bottom: 25px;
+  font-size: 24px;
+}
+.sidebar ul li {
+  list-style: none;
+  padding: 13px;
+  border-radius: 10px;
+  color: #fff;
+  cursor: pointer;
+  transition: .25s;
+}
+.sidebar ul li:hover,
+.sidebar ul li.active {
+  background: rgba(255,255,255,0.13);
+}
+
+/* ===== CONTENT AREA CENTER FIX ===== */
+.content {
+  flex: 1;
+  padding: 35px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.page-title {
+  width: 100%;
+  max-width: 1200px;
+  font-size: 28px;
+  font-weight: 700;
+  margin-bottom: 22px;
+}
+
+/* ===== DASHBOARD CARDS CENTER ===== */
+.card-container {
+  width: 100%;
+  max-width: 1200px;
+  display: flex;
+  justify-content: center;
+  gap: 28px;
+  flex-wrap: wrap;
+}
+.card {
+  width: 250px;
+  background: #fff;
+  border-radius: 18px;
+  padding: 22px;
+  text-align: center;
+  transition: .25s;
+  cursor: pointer;
+  box-shadow: 0 8px 22px rgba(0,0,0,.08);
+}
+.card:hover {
+  transform: translateY(-7px) scale(1.03);
+}
+.card-icon {
+  width: 55px;
+  height: 55px;
+  margin-bottom: 12px;
+}
+
+/* Button ke Produk */
+.btn-to-product {
+  margin-top: 35px;
+  padding: 14px 45px;
+  border-radius: 14px;
+  background: var(--coffee);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+  transition: .25s;
+}
+.btn-to-product:hover {
+  background: #4a2c18;
+  transform: scale(1.05);
+}
+
+/* ===== TABLE ===== */
+.styled-table {
+  width: 100%;
+  max-width: 1200px;
+  border-collapse: collapse;
+  margin-top: 22px;
+  background: #fff;
+  overflow: hidden;
+  border-radius: 14px;
+  box-shadow: 0 10px 32px rgba(0,0,0,.08);
+}
+.styled-table thead {
+  background: linear-gradient(90deg, var(--coffee), var(--coffee-light));
+  color: #fff;
+}
+.styled-table th,
+.styled-table td {
+  padding: 14px;
+  text-align: center;
+  border-bottom: 1px solid #eee1d6;
+}
+.styled-table tbody tr:hover {
+  background: #f9efe4;
+  transform: scale(1.01);
+  transition: .15s;
+}
+
+.btn-edit, .btn-delete {
+  border: none;
+  padding: 6px 10px;
+  font-size: 13px;
+  border-radius: 8px;
+  cursor: pointer;
+  color: #fff;
+}
+.btn-edit { background: #5cb85c; }
+.btn-delete { background: #d9534f; }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .login-wrapper {
+    flex-direction: column;
+    height: auto;
+  }
+  .sidebar { display: none; }
+  .card-container {
+    flex-direction: column;
+    align-items: center;
+  }
+}
